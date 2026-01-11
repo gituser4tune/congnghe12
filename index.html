@@ -1,0 +1,374 @@
+<!DOCTYPE HTML>
+<!--
+	Dimension by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Dimension by HTML5 UP</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<div class="content">
+							<div class="inner">
+								<h1>Công nghệ 12</h1>
+								<h2>Bài 18: Giới thiệu về điện tử tương tự</h2>
+							</div>
+						</div>
+						<nav>
+							<ul>
+								<li><a href="#1"><h2>1</h2></a></li>
+								<li><a href="#2"><h2>2</h2></a></li>
+								<li><a href="#3"><h2>3</h2></a></li>
+								<li><a href="#4"><h2>4</h2></a></li>
+								<li><a href="#5"><h2>5</h2></a></li>
+								<li><a href="#6"><h2>6</h2></a></li>
+								<li><a href="#7"><p>quiz</p></a></li>
+								<!--<li><a href="#elements">Elements</a></li>-->
+							</ul>
+						</nav>
+					</header>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- 1 -->
+							<article id="1">
+								<h3 class="major">1. Tổng quan về điện tử tương tự</h3>
+								<span class="image main"><img src="images/Analog-Electronics-Circuit.jpg" alt="" /></span>
+								<p>Điện tử tương tự (Analog Electronics) là một lĩnh vực quan trọng của kỹ thuật điện – điện tử, nghiên cứu các tín hiệu điện có giá trị biến đổi liên tục theo thời gian và các mạch điện dùng để xử lí, truyền dẫn, khuếch đại những tín hiệu đó.</p>
+								<p>Trong đời sống hằng ngày, rất nhiều hiện tượng tự nhiên như âm thanh, ánh sáng, nhiệt độ, áp suất… đều biến thiên một cách liên tục. Khi các đại lượng này được chuyển đổi thành tín hiệu điện để xử lí hoặc truyền đi, ta thu được tín hiệu tương tự. Việc nghiên cứu và ứng dụng các tín hiệu này chính là nội dung cốt lõi của điện tử tương tự.</p>
+								<p>Điện tử tương tự được ứng dụng rộng rãi trong:<br>-Hệ thống âm thanh (micro, ampli, loa)<br>-Phát thanh<br>–Truyền hình analog (AM, FM)<br>-Các mạch khuếch đại, lọc tín hiệu<br>-Thiết bị đo lường và điều khiển truyền thống<br></p>
+							</article>
+
+						<!-- 2 -->
+							<article id="2">
+								<h3 class="major">2. Tín hiệu tương tự</h3>
+								<h3 class="major">2.1. Khái niệm tín hiệu tương tự</h3>
+								<p>Tín hiệu tương tự là tín hiệu điện có giá trị biến thiên liên tục theo thời gian, nghĩa là tại mọi thời điểm, tín hiệu có thể nhận vô số giá trị khác nhau trong một khoảng xác định.</p>
+								<p>Khác với tín hiệu số (chỉ có một số mức rời rạc như 0 và 1), tín hiệu tương tự không bị gián đoạn, phản ánh sát với sự biến đổi của các đại lượng vật lý trong tự nhiên.</p>
+								
+								<h3 class="major">2.2. Đặc điểm của tín hiệu tương tự</h3>
+								<p>Tín hiệu tương tự có các đặc điểm chính sau:<br>-Liên tục theo thời gian: không có bước nhảy đột ngột giữa các giá trị.<br>-Biên độ thay đổi mượt: phản ánh trung thực cường độ của đại lượng ban đầu.<br>-Dễ bị ảnh hưởng bởi nhiễu: do bất kỳ nhiễu nhỏ nào cũng có thể làm sai lệch giá trị tín hiệu.<br>-Thường được biểu diễn bằng đồ thị dạng sóng (hình sin, dạng sóng âm thanh…).</p>
+								
+								<h3 class="major">2.3. Ví dụ về tín hiệu tương tự</h3>
+								<p>-Âm thanh: tiếng nói, tiếng nhạc trong không khí.<br>-Điện áp đầu ra của microphone: biến đổi liên tục theo cường độ âm thanh.<br>-Điện áp trong mạch khuếch đại âm thanh.<br>-Sóng vô tuyến AM, FM trong truyền thanh.</p>
+								<p>Ví dụ: Khi nói vào microphone, sóng âm làm màng rung của microphone dao động, từ đó tạo ra điện áp biến thiên liên tục – chính là tín hiệu điện tương tự.</p>
+							</article>
+
+						<!-- 3 -->
+							<article id="3">
+								<p>Trong các hệ thống điện tử tương tự, tín hiệu không được sử dụng trực tiếp mà thường phải đi qua các khối xử lí để phù hợp với mục đích sử dụng.</p>
+								<h3 class="major">3. Khối xử lí tín hiệu tương tự</h3>
+								<h3 class="major">3.1. Khái niệm khối xử lí tín hiệu</h3>
+								<p>Khối xử lí tín hiệu là một tập hợp các mạch điện tử có nhiệm vụ:<br>-Nhận tín hiệu vào<br>-Biến đổi tín hiệu theo yêu cầu<br>-Tạo ra tín hiệu ra có đặc tính mong muốn</p>
+								<p>Tín hiệu ra có thể:<br>-Tăng hoặc giảm biên độ<br>-Thay đổi dạng sóng<br>-Đảo pha<br>-Mang thêm thông tin</p>
+								
+								<h3 class="major">3.2. Ví dụ về sự biến đổi tín hiệu</h3>
+								<p>Khi một tín hiệu điện tương tự đi qua các khối xử lí khác nhau:<br>-Qua mạch khuếch đại → biên độ tín hiệu tăng<br>-Qua mạch lọc → loại bỏ nhiễu, giữ lại phần mong muốn<br>-Qua mạch điều chế → gắn tín hiệu vào sóng mang để truyền đi xa</p>
+								<p>Như vậy, điện tử tương tự không chỉ tạo ra tín hiệu mà còn kiểm soát và định hình tín hiệu theo mục đích sử dụng.</p>
+							</article>
+
+						<!-- 4 -->
+							<article id="4">
+								<h3 class="major">4. Hệ thống xử lí và truyền tín hiệu tương tự</h3>
+								<h3 class="major">4.1. Cấu trúc chung của hệ thống điện tử tương tự</h3>
+								<p>Một hệ thống điện tử tương tự điển hình gồm các khối chính:<br>-Nguồn tín hiệu (âm thanh, ánh sáng, nhiệt độ…)<br>-Bộ chuyển đổi (chuyển đại lượng vật lý thành tín hiệu điện)<br>-Khối xử lí tín hiệu<br>-Thiết bị đầu ra</p>
+								
+								<h3 class="major">4.2. Ví dụ: Hệ thống truyền âm thanh tương tự</h3>
+								<p>Quá trình truyền âm thanh diễn ra theo các bước sau:<br>1/Âm thanh từ nguồn phát tác động lên microphone.<br>2/Microphone chuyển âm thanh thành tín hiệu điện tương tự.<br>3/Tín hiệu điện được đưa vào mạch khuếch đại để tăng biên độ.<br>4/Tín hiệu có thể được điều chế lên sóng mang cao tần để truyền đi xa.<br>5/Ở phía thu, tín hiệu được giải điều chế, sau đó khuếch đại lại.<br>6/Cuối cùng, loa biến tín hiệu điện thành âm thanh nghe được.<br>7/Quá trình này cho thấy vai trò trung tâm của điện tử tương tự trong việc xử lí và truyền thông tin.</p>
+							</article>
+
+						<!-- 5 -->
+							<article id="5">
+								<h3 class="major">5. Ứng dụng của điện tử tương tự trong thực tế</h3>
+								<span class="image main"><img src="images/20240614173815028.jpg" alt="" /></span>
+								<p>Điện tử tương tự có nhiều ứng dụng quan trọng trong đời sống và kỹ thuật:<br>-Thiết bị âm thanh: ampli, loa, micro<br>-Phát thanh truyền hình analog<br>-Thiết bị đo lường: đồng hồ kim, cảm biến analog<br>-Y tế: máy đo tín hiệu sinh học (ECG, EEG truyền thống)<br>-Điều khiển tự động: các hệ thống điều khiển tuyến tính</p>
+								<p>Mặc dù ngày nay điện tử số phát triển mạnh, điện tử tương tự vẫn giữ vai trò không thể thay thế ở các khâu thu nhận và tiền xử lí tín hiệu.</p>
+							</article>
+
+						<!-- 6 -->
+							<article id="6">
+								<h3 class="major">6. Kết luận</h3>
+								<span class="image main"><img src="images/images.jpg" alt="" /></span>
+								<p>Điện tử tương tự là nền tảng quan trọng của kỹ thuật điện – điện tử, giúp con người xử lí các tín hiệu liên tục phản ánh thế giới tự nhiên. Việc hiểu rõ khái niệm, đặc điểm và ứng dụng của điện tử tương tự là cơ sở để học tốt các nội dung tiếp theo như mạch khuếch đại, mạch lọc, mạch điều chế và cả điện tử số.</p>
+							</article>
+
+						<!-- 7 -->
+							<article id="7">
+								<a href="game.html">Game</a>
+							</article>
+
+						<!-- Elements -->
+							<article id="elements">
+								<h2 class="major">Elements</h2>
+
+								<section>
+									<h3 class="major">Text</h3>
+									<p>This is <b>bold</b> and this is <strong>strong</strong>. This is <i>italic</i> and this is <em>emphasized</em>.
+									This is <sup>superscript</sup> text and this is <sub>subscript</sub> text.
+									This is <u>underlined</u> and this is code: <code>for (;;) { ... }</code>. Finally, <a href="#">this is a link</a>.</p>
+									<hr />
+									<h2>Heading Level 2</h2>
+									<h3>Heading Level 3</h3>
+									<h4>Heading Level 4</h4>
+									<h5>Heading Level 5</h5>
+									<h6>Heading Level 6</h6>
+									<hr />
+									<h4>Blockquote</h4>
+									<blockquote>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan faucibus. Vestibulum ante ipsum primis in faucibus lorem ipsum dolor sit amet nullam adipiscing eu felis.</blockquote>
+									<h4>Preformatted</h4>
+									<pre><code>i = 0;
+
+while (!deck.isInOrder()) {
+    print 'Iteration ' + i;
+    deck.shuffle();
+    i++;
+}
+
+print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
+								</section>
+
+								<section>
+									<h3 class="major">Lists</h3>
+
+									<h4>Unordered</h4>
+									<ul>
+										<li>Dolor pulvinar etiam.</li>
+										<li>Sagittis adipiscing.</li>
+										<li>Felis enim feugiat.</li>
+									</ul>
+
+									<h4>Alternate</h4>
+									<ul class="alt">
+										<li>Dolor pulvinar etiam.</li>
+										<li>Sagittis adipiscing.</li>
+										<li>Felis enim feugiat.</li>
+									</ul>
+
+									<h4>Ordered</h4>
+									<ol>
+										<li>Dolor pulvinar etiam.</li>
+										<li>Etiam vel felis viverra.</li>
+										<li>Felis enim feugiat.</li>
+										<li>Dolor pulvinar etiam.</li>
+										<li>Etiam vel felis lorem.</li>
+										<li>Felis enim et feugiat.</li>
+									</ol>
+									<h4>Icons</h4>
+									<ul class="icons">
+										<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
+										<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
+										<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+										<li><a href="#" class="icon brands fa-github"><span class="label">Github</span></a></li>
+									</ul>
+
+									<h4>Actions</h4>
+									<ul class="actions">
+										<li><a href="#" class="button primary">Default</a></li>
+										<li><a href="#" class="button">Default</a></li>
+									</ul>
+									<ul class="actions stacked">
+										<li><a href="#" class="button primary">Default</a></li>
+										<li><a href="#" class="button">Default</a></li>
+									</ul>
+								</section>
+
+								<section>
+									<h3 class="major">Table</h3>
+									<h4>Default</h4>
+									<div class="table-wrapper">
+										<table>
+											<thead>
+												<tr>
+													<th>Name</th>
+													<th>Description</th>
+													<th>Price</th>
+												</tr>
+											</thead>
+											<tbody>
+												<tr>
+													<td>Item One</td>
+													<td>Ante turpis integer aliquet porttitor.</td>
+													<td>29.99</td>
+												</tr>
+												<tr>
+													<td>Item Two</td>
+													<td>Vis ac commodo adipiscing arcu aliquet.</td>
+													<td>19.99</td>
+												</tr>
+												<tr>
+													<td>Item Three</td>
+													<td> Morbi faucibus arcu accumsan lorem.</td>
+													<td>29.99</td>
+												</tr>
+												<tr>
+													<td>Item Four</td>
+													<td>Vitae integer tempus condimentum.</td>
+													<td>19.99</td>
+												</tr>
+												<tr>
+													<td>Item Five</td>
+													<td>Ante turpis integer aliquet porttitor.</td>
+													<td>29.99</td>
+												</tr>
+											</tbody>
+											<tfoot>
+												<tr>
+													<td colspan="2"></td>
+													<td>100.00</td>
+												</tr>
+											</tfoot>
+										</table>
+									</div>
+
+									<h4>Alternate</h4>
+									<div class="table-wrapper">
+										<table class="alt">
+											<thead>
+												<tr>
+													<th>Name</th>
+													<th>Description</th>
+													<th>Price</th>
+												</tr>
+											</thead>
+											<tbody>
+												<tr>
+													<td>Item One</td>
+													<td>Ante turpis integer aliquet porttitor.</td>
+													<td>29.99</td>
+												</tr>
+												<tr>
+													<td>Item Two</td>
+													<td>Vis ac commodo adipiscing arcu aliquet.</td>
+													<td>19.99</td>
+												</tr>
+												<tr>
+													<td>Item Three</td>
+													<td> Morbi faucibus arcu accumsan lorem.</td>
+													<td>29.99</td>
+												</tr>
+												<tr>
+													<td>Item Four</td>
+													<td>Vitae integer tempus condimentum.</td>
+													<td>19.99</td>
+												</tr>
+												<tr>
+													<td>Item Five</td>
+													<td>Ante turpis integer aliquet porttitor.</td>
+													<td>29.99</td>
+												</tr>
+											</tbody>
+											<tfoot>
+												<tr>
+													<td colspan="2"></td>
+													<td>100.00</td>
+												</tr>
+											</tfoot>
+										</table>
+									</div>
+								</section>
+
+								<section>
+									<h3 class="major">Buttons</h3>
+									<ul class="actions">
+										<li><a href="#" class="button primary">Primary</a></li>
+										<li><a href="#" class="button">Default</a></li>
+									</ul>
+									<ul class="actions">
+										<li><a href="#" class="button">Default</a></li>
+										<li><a href="#" class="button small">Small</a></li>
+									</ul>
+									<ul class="actions">
+										<li><a href="#" class="button primary icon solid fa-download">Icon</a></li>
+										<li><a href="#" class="button icon solid fa-download">Icon</a></li>
+									</ul>
+									<ul class="actions">
+										<li><span class="button primary disabled">Disabled</span></li>
+										<li><span class="button disabled">Disabled</span></li>
+									</ul>
+								</section>
+
+								<section>
+									<h3 class="major">Form</h3>
+									<form method="post" action="#">
+										<div class="fields">
+											<div class="field half">
+												<label for="demo-name">Name</label>
+												<input type="text" name="demo-name" id="demo-name" value="" placeholder="Jane Doe" />
+											</div>
+											<div class="field half">
+												<label for="demo-email">Email</label>
+												<input type="email" name="demo-email" id="demo-email" value="" placeholder="jane@untitled.tld" />
+											</div>
+											<div class="field">
+												<label for="demo-category">Category</label>
+												<select name="demo-category" id="demo-category">
+													<option value="">-</option>
+													<option value="1">Manufacturing</option>
+													<option value="1">Shipping</option>
+													<option value="1">Administration</option>
+													<option value="1">Human Resources</option>
+												</select>
+											</div>
+											<div class="field half">
+												<input type="radio" id="demo-priority-low" name="demo-priority" checked>
+												<label for="demo-priority-low">Low</label>
+											</div>
+											<div class="field half">
+												<input type="radio" id="demo-priority-high" name="demo-priority">
+												<label for="demo-priority-high">High</label>
+											</div>
+											<div class="field half">
+												<input type="checkbox" id="demo-copy" name="demo-copy">
+												<label for="demo-copy">Email me a copy</label>
+											</div>
+											<div class="field half">
+												<input type="checkbox" id="demo-human" name="demo-human" checked>
+												<label for="demo-human">Not a robot</label>
+											</div>
+											<div class="field">
+												<label for="demo-message">Message</label>
+												<textarea name="demo-message" id="demo-message" placeholder="Enter your message" rows="6"></textarea>
+											</div>
+										</div>
+										<ul class="actions">
+											<li><input type="submit" value="Send Message" class="primary" /></li>
+											<li><input type="reset" value="Reset" /></li>
+										</ul>
+									</form>
+								</section>
+
+							</article>
+
+					</div>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<p>Bài làm của Lê Văn Đại Nghĩa và Trần Hữu Đạt</p>
+					</footer>
+
+			</div>
+
+		<!-- BG -->
+			<div id="bg"></div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
